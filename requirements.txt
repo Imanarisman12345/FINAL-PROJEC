@@ -1,0 +1,7 @@
+streamlit
+fastapi
+uvicorn
+tensorflow
+pillow
+sqlite3  
+python-multipart
